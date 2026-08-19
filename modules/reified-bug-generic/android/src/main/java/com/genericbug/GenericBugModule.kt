@@ -17,7 +17,7 @@ class GenericBugModule : Module() {
     Function("doSomething") { input: String ->
       Log.d(LOG_TAG, "doSomething: $input")
       // Uncomment this line to resolve the issue
-      // return@Function Unit
+      return@Function Unit
     }
   }
 }
